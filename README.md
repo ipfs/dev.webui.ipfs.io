@@ -8,7 +8,7 @@ Do not commit here and do not open PRs. Everything on the `gh-pages` branch is m
 
 - Every merge to `main` in `ipfs/ipfs-webui` runs the `publishPreview` job in its `ci.yml`, which force-pushes the built app to the `gh-pages` branch of this repo as a single orphan commit (no history, so the repo stays small).
 - GitHub Pages serves that branch at <https://dev.webui.ipfs.io>. The custom domain lives in this repo's Pages settings and in the `CNAME` file, which CI rewrites on every push.
-- The same build is pinned to IPFS and published under DNSLink (`_dnslink.dev.webui.ipfs.io`), so the preview is also reachable over IPFS, for example as `ipfs://dev.webui.ipfs.io` in Brave or via IPFS Companion. GitHub Pages only provides the plain HTTPS entrypoint.
+- The same build is pinned to IPFS and published under DNSLink (`_dnslink.dev.webui.ipfs.io`), so the preview is also reachable over IPFS, for example as `ipns://dev.webui.ipfs.io` via IPFS Companion. GitHub Pages only provides the plain HTTPS entrypoint.
 
 ## Operations
 
